@@ -1,0 +1,1 @@
+window.I18N={lang:localStorage.getItem('os_lang')||'en',t(en,zh){return this.lang==='zh'?zh:en},apply(){document.documentElement.lang=this.lang==='zh'?'zh-CN':'en';document.querySelectorAll('[data-en][data-zh]').forEach(el=>el.textContent=el.dataset[this.lang]);document.dispatchEvent(new Event('languagechange'))}};

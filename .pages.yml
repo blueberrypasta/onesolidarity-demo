@@ -1,0 +1,156 @@
+media:
+  input: assets/uploads
+  output: assets/uploads
+
+content:
+  - name: news
+    label: News & Stories / 新闻动态
+    type: file
+    path: data/news.json
+    format: json
+    list: true
+    fields:
+      - name: id
+        label: ID (short slug, e.g. winter-2026)
+        type: string
+        required: true
+      - name: date
+        label: Date / 日期 (YYYY-MM-DD)
+        type: string
+        required: true
+      - name: category
+        label: Category / 分类
+        type: select
+        options:
+          values: [Community, Events, Programs, Announcement]
+      - name: title
+        label: Title (English)
+        type: string
+        required: true
+      - name: titleZh
+        label: 标题 (中文)
+        type: string
+      - name: image
+        label: Photo (optional) / 配图（可选）
+        type: image
+      - name: excerpt
+        label: Short Summary (English)
+        type: text
+      - name: excerptZh
+        label: 简介 (中文)
+        type: text
+      - name: body
+        label: Full Story (English)
+        type: text
+      - name: bodyZh
+        label: 正文 (中文)
+        type: text
+      - name: sourceUrl
+        label: External Link (optional) / 原文链接（可选）
+        type: string
+
+  - name: site
+    label: Home & Contact Text / 首页与联系方式
+    type: file
+    path: data/site.json
+    format: json
+    fields:
+      - name: heroTitle
+        label: Home Headline (English)
+        type: string
+      - name: heroTitleZh
+        label: 首页主标题 (中文)
+        type: string
+      - name: heroSubtitle
+        label: Home Subtitle (English)
+        type: text
+      - name: heroSubtitleZh
+        label: 首页副标题 (中文)
+        type: text
+      - name: mission
+        label: Our Mission (English)
+        type: text
+      - name: missionZh
+        label: 我们的使命 (中文)
+        type: text
+      - name: vision
+        label: Our Vision (English)
+        type: text
+      - name: visionZh
+        label: 我们的愿景 (中文)
+        type: text
+      - name: community
+        label: Our Community (English)
+        type: text
+      - name: communityZh
+        label: 我们的社区 (中文)
+        type: text
+      - name: contactEmail
+        label: Contact Email / 联系邮箱
+        type: string
+      - name: mailingAddress
+        label: Mailing Address / 邮寄地址
+        type: string
+      - name: instagramUrl
+        label: Instagram URL
+        type: string
+
+  - name: events_backup
+    label: Calendar Backup (Optional — Live Calendar uses Google Sheet)
+    type: file
+    path: data/events.json
+    format: json
+    list: true
+    fields:
+      - name: id
+        label: ID
+        type: string
+        required: true
+      - name: date
+        label: Date (YYYY-MM-DD)
+        type: string
+        required: true
+      - name: startTime
+        label: Start Time (HH:MM)
+        type: string
+      - name: endTime
+        label: End Time (HH:MM)
+        type: string
+      - name: category
+        label: Category
+        type: select
+        options:
+          values: [english, arts, outdoor, youth, community]
+      - name: status
+        label: Status
+        type: select
+        options:
+          values: [upcoming, past]
+      - name: isSample
+        label: Sample Placeholder?
+        type: boolean
+      - name: title
+        label: Title (English)
+        type: string
+        required: true
+      - name: titleZh
+        label: 标题 (中文)
+        type: string
+      - name: location
+        label: Location / 地点
+        type: string
+      - name: summary
+        label: Summary (English)
+        type: text
+      - name: summaryZh
+        label: 简介 (中文)
+        type: text
+      - name: details
+        label: Details (English)
+        type: text
+      - name: detailsZh
+        label: 详情 (中文)
+        type: text
+      - name: rsvpUrl
+        label: RSVP Link (optional)
+        type: string
